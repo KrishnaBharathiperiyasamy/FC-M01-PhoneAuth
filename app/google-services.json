@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "805982652277",
+    "project_id": "fc-m01-phoneauth",
+    "storage_bucket": "fc-m01-phoneauth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805982652277:android:5d516357bca2f66aa9353c",
+        "android_client_info": {
+          "package_name": "com.fcm01.phoneauth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACzdX47s7GxOUBS-u8xhuSl8JqqulOF1I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

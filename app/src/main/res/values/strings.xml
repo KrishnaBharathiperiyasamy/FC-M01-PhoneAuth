@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FC-M01 Authentication</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in securely using your mobile number.</string>
+    <string name="country_code_hint">Code</string>
+    <string name="default_country_code">+91</string>
+    <string name="phone_number_hint">Phone Number</string>
+    <string name="send_otp">Continue</string>
+    <string name="otp_title">Verify Your Number</string>
+    <string name="otp_subtitle">Enter the 6-digit code sent to %1$s</string>
+    <string name="otp_hint">6-Digit OTP</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="resend_otp">Resend OTP</string>
+    <string name="resend_timer">Resend OTP in %1$ds</string>
+    <string name="error_invalid_country_code">Enter a valid country code (e.g. +91)</string>
+    <string name="error_invalid_phone">Enter a valid 10-digit phone number</string>
+    <string name="error_invalid_otp">Enter a valid 6-digit OTP</string>
+    <string name="auth_success_new">Verified! New user detected.</string>
+    <string name="auth_success_existing">Verified! Existing user signed in.</string>
+
+    <!-- Registration Screen -->
+    <string name="register_title">Complete Your Profile</string>
+    <string name="register_subtitle">Tell us a bit about yourself to finish setting up your account.</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="email_hint">Email Address</string>
+    <string name="dob_hint">Date of Birth (YYYY-MM-DD)</string>
+    <string name="verified_phone_label">Verified Phone: %1$s</string>
+    <string name="complete_registration">Create Account</string>
+    <string name="error_invalid_full_name">Enter a valid full name (at least 2 characters)</string>
+    <string name="error_invalid_email">Enter a valid email address</string>
+    <string name="error_invalid_dob">Select a valid date of birth</string>
+    <string name="error_not_authenticated">Session expired. Please sign in again.</string>
+    <string name="error_profile_exists">Account profile already exists. Redirecting to dashboard.</string>
+    <string name="error_network_or_database">Unable to connect. Please check your network and try again.</string>
+
+    <!-- Dashboard Screen -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_welcome">Welcome, %1$s</string>
+    <string name="dashboard_phone_label">Phone Number</string>
+    <string name="dashboard_email_label">Email Address</string>
+    <string name="dashboard_dob_label">Date of Birth</string>
+    <string name="dashboard_loading">Loading your profile…</string>
+    <string name="retry">Retry</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="view_edit_profile">View / Edit Profile</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">My Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="profile_updated">Profile updated successfully.</string>
+    <string name="biometric_login_title">Biometric Login</string>
+    <string name="biometric_login_subtitle">Require fingerprint, face, or device lock when opening the app</string>
+    <string name="biometric_status_enabled">Biometric Login: Enabled</string>
+    <string name="biometric_status_disabled">Biometric Login: Disabled</string>
+    <string name="verified_badge">Verified</string>
+    <string name="biometric_prompt_title">Verify Your Identity</string>
+    <string name="biometric_prompt_enable_subtitle">Authenticate to enable biometric login</string>
+    <string name="biometric_prompt_unlock_subtitle">Unlock your account to continue</string>
+    <string name="biometric_not_available">Biometric or device screen lock is not set up on this device.</string>
+    <string name="biometric_enabled">Biometric login enabled.</string>
+    <string name="biometric_disabled">Biometric login disabled.</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_checking_session">Checking session…</string>
+    <string name="unlock_with_biometrics">Unlock</string>
+    <string name="login_with_biometrics">Login with Biometrics</string>
+    <string name="biometric_failed_try_again">Biometric not recognized. Try again.</string>
+    <string name="logout_confirm_title">Sign Out</string>
+    <string name="logout_confirm_message">Are you sure you want to sign out?</string>
+    <string name="cancel">Cancel</string>
+</resources>

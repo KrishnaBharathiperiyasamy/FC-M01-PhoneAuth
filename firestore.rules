@@ -1,0 +1,96 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: users
+    // Document ID: {userId} (Firebase Auth UID)
+    // Fields:
+    //   - uid: string (required, immutable, must equal request.auth.uid)
+    //   - phoneNumber: string (required, immutable, 1..30 chars)
+    //   - fullName: string (required, 1..100 chars)
+    //   - email: string (required, 3..254 chars)
+    //   - dateOfBirth: string (required, 1..30 chars)
+    //   - createdAt: timestamp (required, immutable, equals request.time on create)
+    //   - updatedAt: timestamp (required, equals request.time on create/update)
+    //
+    // ===============================================================
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function validString(data, field, minLen, maxLen) {
+      return data[field] is string
+        && data[field].size() >= minLen
+        && data[field].size() <= maxLen;
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+
+    function isValidUser(data, userId) {
+      let allowedFields = [
+        'uid',
+        'phoneNumber',
+        'fullName',
+        'email',
+        'dateOfBirth',
+        'createdAt',
+        'updatedAt'
+      ];
+      return data.keys().hasAll(allowedFields)
+        && data.keys().hasOnly(allowedFields)
+        && data.uid is string
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && validString(data, 'phoneNumber', 1, 30)
+        && validString(data, 'fullName', 1, 100)
+        && validString(data, 'email', 3, 254)
+        && validString(data, 'dateOfBirth', 1, 30)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /users/{userId} {
+      allow get: if isOwner(userId);
+      allow list: if false;
+
+      allow create: if isOwner(userId)
+        && !exists(/databases/$(database)/documents/users/$(userId))
+        && isValidUser(request.resource.data, userId)
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.updatedAt == request.time;
+
+      allow update: if isOwner(userId)
+        && isValidUser(request.resource.data, userId)
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.phoneNumber == resource.data.phoneNumber
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.updatedAt == request.time;
+
+      allow delete: if false;
+    }
+
+    // Default deny all other collections/paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

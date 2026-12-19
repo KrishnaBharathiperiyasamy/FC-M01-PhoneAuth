@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\drawable_bg_avatar_circle.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\drawable\\bg_avatar_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\drawable_ic_auth_shield.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\drawable\\ic_auth_shield.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\layout_activity_dashboard.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\layout\\activity_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\drawable_ic_biometric.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\drawable\\ic_biometric.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\layout_activity_edit_profile.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\layout\\activity_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\drawable_bg_otp_box.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\drawable\\bg_otp_box.xml"
+    },
+    {
+        "merged": "com.fcm01.phoneauth.app-debug-5:/layout_activity_otp_verification.xml.flat",
+        "source": "com.fcm01.phoneauth.app-main-7:/layout/activity_otp_verification.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\layout_activity_otp_verification.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\layout\\activity_otp_verification.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\drawable_bg_badge_success.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\drawable\\bg_badge_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\layout_activity_phone_login.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\layout\\activity_phone_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-debug-5:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\krish\\.gradle\\daemon\\8.11.1\\com.fcm01.phoneauth.app-main-7:\\layout\\activity_profile.xml"
+    }
+]
